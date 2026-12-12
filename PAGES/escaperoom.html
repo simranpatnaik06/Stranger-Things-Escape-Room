@@ -197,14 +197,6 @@
             min-height: 45px;
         }
 
-        /*.Enter-btn {
-            background:transparent;
-            border: 2px solid #e51b2b;
-            color: #e51b2b;
-            font-weight: bold;
-            animation: glowPulse 2s ease-in-out infinite;
-            transition: all 0.3s ease;
-        }*/
 
         /* =========================
    PUZZLE ENTER BUTTON
@@ -262,14 +254,6 @@
             }
         }
 
-        /*.Enter-btn:hover {
-            background: #d7192a;
-            color: white;
-            transform: scale(1. 08);
-            box-shadow: 0 0 20px #e51b2b, 0 0 40px rgba(229, 27, 43, 0.9);
-            cursor: pointer;
-         }*/
-
 
          .particles {
     position: fixed;
@@ -307,7 +291,212 @@
         opacity: 0.4;
     }
 }
+/* =========================================
+   RESPONSIVE LAYOUT
+========================================= */
 
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.navbar {
+    height: auto;
+    min-height: 100px;
+    gap: 18px;
+}
+
+.navbar > .container-fluid {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.logo-img {
+    display: block;
+    width: auto;
+    max-width: min(100%, 260px);
+    height: clamp(58px, 7vw, 100px);
+    object-fit: contain;
+}
+
+.nav-links {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+}
+
+.nav-link {
+    height: auto;
+    margin: 8px 4px;
+    white-space: nowrap;
+}
+
+.heading {
+    padding-inline: 20px;
+}
+
+.heading h1 {
+    font-size: clamp(34px, 5vw, 58px);
+    overflow-wrap: anywhere;
+}
+
+.container.pb-5 {
+    width: min(100% - 32px, 1320px);
+}
+
+.puzzle-card {
+    height: 100%;
+    min-height: 420px;
+}
+
+.puzzle-image {
+    width: 100%;
+    height: clamp(180px, 18vw, 230px);
+    object-fit: cover;
+}
+
+/* Medium screens */
+@media (max-width: 1000px) {
+    .navbar {
+        padding: 14px 28px;
+    }
+
+    .navbar > .container-fluid {
+        justify-content: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        margin-left: 0;
+    }
+
+    .nav-link {
+        margin: 5px 4px;
+        height: auto;
+    }
+
+    .heading {
+        margin: 38px 0 28px;
+    }
+}
+
+/* Portrait phones */
+@media (max-width: 600px) {
+    .navbar {
+        min-height: 0;
+        padding: 14px 16px;
+    }
+
+    .navbar > .container-fluid {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .logo-img {
+        height: 64px;
+        max-width: 75vw;
+        margin: 0 auto;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        gap: 4px 12px;
+    }
+
+    .nav-link {
+        font-size: 13px;
+        padding: 5px 2px;
+        margin: 2px;
+    }
+
+    .heading {
+        margin: 30px 0 22px;
+        padding-inline: 16px;
+    }
+
+    .heading h1 {
+        font-size: clamp(28px, 8vw, 40px);
+        letter-spacing: 2px;
+    }
+
+    .heading p {
+        padding-inline: 8px;
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .container.pb-5 {
+        width: calc(100% - 28px);
+    }
+
+    .puzzle-card {
+        min-height: 0;
+    }
+
+    .puzzle-image {
+        height: clamp(190px, 58vw, 260px);
+    }
+
+    .puzzle-content {
+        padding: 18px 14px;
+    }
+}
+
+/* Landscape phones */
+@media (max-width: 900px) and (orientation: landscape) {
+    .navbar {
+        min-height: 76px;
+        padding: 8px 20px;
+    }
+
+    .navbar > .container-fluid {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .logo-img {
+        height: 58px;
+    }
+
+    .nav-links {
+        width: auto;
+        justify-content: flex-end;
+        gap: 4px 10px;
+    }
+
+    .nav-link {
+        font-size: 13px;
+        margin: 2px;
+    }
+
+    .heading {
+        margin: 22px 0 18px;
+    }
+
+    .heading h1 {
+        font-size: clamp(30px, 5vw, 42px);
+    }
+}
+
+/* Short laptop screens */
+@media (max-height: 650px) and (min-width: 601px) {
+    .heading {
+        margin-top: 28px;
+        margin-bottom: 22px;
+    }
+}
 
 </style>
 

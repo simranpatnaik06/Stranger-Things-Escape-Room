@@ -464,3 +464,162 @@ body {
         width: 280px;
     }
 }
+/* =========================================
+   RESPONSIVE LAYOUT
+========================================= */
+
+body {
+    min-height: 100vh;
+    min-height: 100svh;
+    height: auto;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.victory-container {
+    min-height: calc(100vh - 90px);
+    min-height: calc(100svh - 90px);
+    height: auto;
+    padding: 30px 24px 50px;
+}
+
+.victory-content {
+    width: min(600px, 100%);
+    margin-inline: auto;
+}
+
+.victory-logo img {
+    display: block;
+    width: min(370px, 80vw);
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 25px;
+}
+
+.victory-content h1 {
+    font-size: clamp(34px, 5vw, 55px);
+    overflow-wrap: anywhere;
+}
+
+.victory-content p {
+    font-size: clamp(15px, 2vw, 18px);
+}
+
+.victory-buttons a {
+    display: block;
+    max-width: 100%;
+    text-align: center;
+}
+
+/* Tablets and smaller laptops */
+@media (max-width: 900px) {
+    .navbar {
+        height: auto;
+        min-height: 90px;
+        padding: 15px 24px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .navbar nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px 20px;
+    }
+
+    .victory-container {
+        min-height: 0;
+        padding: 35px 20px 50px;
+    }
+}
+
+/* Portrait phones */
+@media (max-width: 600px) {
+    .navbar {
+        padding: 14px 16px;
+    }
+
+    .logo img {
+        width: min(180px, 65vw);
+        height: auto;
+    }
+
+    .navbar nav {
+        width: 100%;
+        gap: 12px 18px;
+    }
+
+    .navbar nav a {
+        font-size: 13px;
+    }
+
+    .victory-container {
+        padding: 28px 18px 40px;
+    }
+
+    .victory-logo img {
+        width: min(300px, 78vw);
+        margin-bottom: 18px;
+    }
+
+    .victory-content h1 {
+        font-size: clamp(30px, 9vw, 40px);
+        margin-bottom: 16px;
+    }
+
+    .victory-content p {
+        line-height: 1.55;
+    }
+
+    .victory-buttons {
+        gap: 13px;
+    }
+
+    .play-again-btn,
+    .home-btn {
+        width: min(220px, 85vw);
+    }
+}
+
+/* Landscape phones */
+@media (max-width: 900px) and (orientation: landscape) {
+    .navbar {
+        min-height: 70px;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .navbar nav {
+        width: auto;
+        flex-wrap: wrap;
+    }
+
+    .victory-container {
+        padding-top: 18px;
+        padding-bottom: 28px;
+    }
+
+    .victory-logo img {
+        width: min(230px, 38vw);
+        margin-bottom: 12px;
+    }
+
+    .victory-content h1 {
+        font-size: clamp(28px, 5vw, 38px);
+    }
+}
+
+/* Short laptop screens */
+@media (max-height: 650px) {
+    .victory-container {
+        min-height: 0;
+        padding-top: 20px;
+        padding-bottom: 30px;
+    }
+
+    .victory-logo img {
+        width: min(270px, 45vw);
+        margin-bottom: 14px;
+    }
+}

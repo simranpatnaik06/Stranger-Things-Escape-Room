@@ -434,13 +434,14 @@ function checkAnswer() {
 function wrongAnswer() {
     const wrongAnswerScreen = document.getElementById("wrongAnswerScreen");
     const part2Video = document.getElementById("part2Video");
+
     backgroundMusic.pause();
+
     wrongAnswerScreen.style.display = "flex";
 
     part2Video.currentTime = 0;
     part2Video.play().catch(() => {});
 }
-
 // =========================================
 // PUZZLE SOLVED
 // =========================================
@@ -462,66 +463,7 @@ function wrongAnswer() {
         nextButton.style.display = "inline-block";
     }, 1000);
 }
-   //function puzzleSolved() {
-    //gameMessage.textContent =
-    //    "✓ PUZZLE SOLVED — THE WALL HAS SPOKEN.";
-
-    //gameMessage.style.color = "#ffffff";
-
-    //answerInput.disabled = true;
-    //submitButton.disabled = true;
-
-    //letters.forEach((letter) => {
-
-       // letter.style.setProperty(
-        //    "--light-color",
-         //   "#ff2020"
-       // );
-
-        l//etter.classList.add("active");
-
-    //});
-
-    //setTimeout(() => {
-
-       // nextButton.style.display = "inline-block";
-
-    //}, 500);
-//}
-
-/*function puzzleSolved() {
-
-    gameMessage.textContent =
-        "✓ PUZZLE SOLVED — THE WALL HAS SPOKEN.";
-
-    gameMessage.style.color =
-        "#ffffff";
-
-
-    // Disable input
-    answerInput.disabled = true;
-
-
-    // Disable submit
-    submitButton.disabled = true;
-
-
-    // -------------------------------------
-    // ALL LETTERS GLOW
-    // -------------------------------------
-
-    letters.forEach((letter) => {
-
-        letter.style.setProperty(
-            "--light-color",
-            "#ff2020"
-        );
-
-        letter.classList.add("active");
-
-    });*/
-
-
+   
     // -------------------------------------
     // SHOW NEXT BUTTON
     // -------------------------------------

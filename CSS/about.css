@@ -1130,3 +1130,213 @@ blockquote {
     }
 
 }
+/* =========================================
+   RESPONSIVE LAYOUT
+========================================= */
+
+section {
+    min-height: 100svh;
+    height: auto;
+}
+
+.polymorphism {
+    overflow: visible;
+}
+
+.intro-text,
+.minds-text {
+    width: 100%;
+}
+
+.brain-video-container {
+    max-width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+}
+
+.brain-video-container video {
+    display: block;
+}
+
+.team-container {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.team-card,
+.await-card,
+.poly-card {
+    min-width: 0;
+}
+
+.poly-card-container {
+    max-width: 100%;
+}
+
+/* Smaller laptops and tablets */
+@media (max-width: 1100px) {
+    .team-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .poly-card-container {
+        width: min(900px, 94vw);
+    }
+}
+
+/* Phones */
+@media (max-width: 700px) {
+    section {
+        padding: 70px 6%;
+    }
+
+    .about-intro h1 {
+        font-size: clamp(34px, 8vw, 45px);
+        letter-spacing: 2px;
+        line-height: 1.05;
+    }
+
+    .section-label {
+        font-size: clamp(17px, 4vw, 24px);
+        letter-spacing: 4px;
+        text-align: center;
+    }
+
+    .intro-warning {
+        font-size: 18px;
+    }
+
+    .intro-text {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    blockquote {
+        padding-left: 15px;
+        font-size: clamp(16px, 4vw, 20px);
+        letter-spacing: 2px;
+    }
+
+    .awaits h2,
+    .four-minds-intro h2,
+    .four-minds h2,
+    .polymorphism h2,
+    .final-section h2 {
+        font-size: clamp(30px, 7vw, 45px);
+        letter-spacing: 3px;
+        margin-bottom: 32px;
+    }
+
+    .awaits-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .await-card {
+        width: 100%;
+    }
+
+    .brain-video-container {
+        width: 100%;
+    }
+
+    .minds-text {
+        font-size: 15px;
+    }
+
+    .team-container {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .team-image {
+        height: clamp(230px, 70vw, 350px);
+    }
+
+    .poly-card-container {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+        min-height: 0;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .poly-card {
+        position: relative;
+        inset: auto;
+        width: 100%;
+        min-height: 0;
+        transform: none;
+    }
+
+    .poly-card h3 {
+        margin-top: 18px;
+        font-size: 23px;
+    }
+
+    .poly-card:hover {
+        transform: translateY(-3px) scale(1.01);
+    }
+
+    .poly-subtitle {
+        text-align: center;
+        margin-bottom: 25px;
+        font-size: 15px;
+    }
+
+    .collective {
+        margin-top: 28px;
+    }
+
+    .collective h3 {
+        font-size: 17px;
+        letter-spacing: 3px;
+    }
+
+    .final-section > p:not(.section-label) {
+        font-size: 16px;
+    }
+}
+
+/* Landscape phones */
+@media (max-width: 900px) and (orientation: landscape) {
+    section {
+        padding: 48px 7%;
+    }
+
+    .awaits-container {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .await-card {
+        width: min(30%, 210px);
+    }
+
+    .team-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .poly-card-container {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        min-height: 0;
+        height: auto;
+    }
+
+    .poly-card {
+        position: relative;
+        width: 100%;
+        min-height: 0;
+        transform: none;
+    }
+}
+
+/* Short laptop screens */
+@media (max-height: 600px) and (min-width: 701px) {
+    section {
+        padding-top: 48px;
+        padding-bottom: 48px;
+    }
+}
