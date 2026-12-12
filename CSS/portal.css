@@ -1173,8 +1173,7 @@ body {
 }
 
 /* ==========================================
-   PHONE LANDSCAPE - SIMRAN LARGER
-   SMALLER DIALOGUE BOX - NO INNER SCROLL
+   PHONE LANDSCAPE - FINAL GUIDE LAYOUT
 ========================================== */
 
 @media (max-width: 950px) and (orientation: landscape) {
@@ -1218,8 +1217,7 @@ body {
         top: auto;
         transform: none;
 
-        width: 96%;
-        max-width: 1200px;
+        width: 94%;
         min-height: 100svh;
         margin: 0 auto;
 
@@ -1227,45 +1225,49 @@ body {
         flex-direction: row;
         align-items: flex-end;
         justify-content: center;
-        gap: 2vw;
+        gap: 3vw;
         padding: 0;
     }
 
-    /* SIMRAN - MUCH LARGER */
+    /* SIMRAN */
     #guideScreen .simran {
         width: auto;
-        height: 98svh;
-        max-width: 57%;
+        height: 75svh;
+        max-width: 52%;
         object-fit: contain;
         object-position: bottom center;
+
         position: relative;
         top: 0;
         align-self: flex-end;
         flex-shrink: 0;
     }
 
-    /* DIALOGUE BOX - SMALLER */
+    /* DIALOGUE - FOREHEAD TO WAIST HEIGHT */
     #guideScreen .text-box {
-        width: 29%;
-        max-width: 29%;
+        width: 34%;
+        max-width: 34%;
         min-width: 0;
+
         height: auto;
         max-height: none;
-        padding: 9px 12px;
-        margin-bottom: 2vh;
+
+        padding: 10px 13px;
+        margin-bottom: 18svh;
+
         overflow: visible;
         flex-shrink: 1;
     }
 
     #guideScreen .text-box p {
         font-size: clamp(10px, 1.7vh, 12px);
-        line-height: 1.35;
-        margin-bottom: 6px;
+        line-height: 1.4;
+        margin-bottom: 7px;
     }
 
     #guideScreen #continueButton {
         margin-top: 5px;
-        padding: 6px 12px;
+        padding: 6px 13px;
         font-size: 11px;
     }
 }
