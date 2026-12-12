@@ -742,3 +742,81 @@ body {
         inset: 0;
     }
 }
+
+/* ==========================================
+   HOME PAGE - SCROLL AND BACKGROUND FIX
+========================================== */
+
+body {
+    isolation: isolate;
+}
+
+.home-page {
+    height: auto !important;
+    min-height: calc(100vh - 56px);
+    min-height: calc(100svh - 56px);
+    overflow: visible !important;
+}
+
+.background-video,
+.video-overlay {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    transform: translate3d(0, 0, 0);
+}
+
+/* ==========================================
+   PHONE LANDSCAPE - KEEP LAPTOP ALIGNMENT
+========================================== */
+
+@media (max-width: 950px) and (orientation: landscape) {
+
+    .home-page {
+        width: 100%;
+        min-height: 100vh;
+        min-height: 100svh;
+        height: auto !important;
+        margin: 0;
+        overflow: visible !important;
+        border-radius: 0;
+    }
+
+    .navbar {
+        height: clamp(90px, 22vh, 190px);
+        justify-content: flex-start;
+        padding-left: clamp(20px, 4vw, 30px);
+    }
+
+    .logo {
+        justify-content: flex-start;
+    }
+
+    .logo img {
+        width: clamp(170px, 30vw, 320px);
+        max-width: 80%;
+    }
+
+    .main-content {
+        align-items: flex-start;
+        text-align: left;
+        padding: 5px clamp(20px, 4vw, 30px) 40px;
+        width: 100%;
+    }
+
+    .main-content h1 {
+        font-size: clamp(25px, 5vh, 38px);
+        text-align: left;
+    }
+
+    .main-content p {
+        font-size: clamp(12px, 2.5vh, 17px);
+        text-align: left;
+    }
+
+    .escape-button {
+        font-size: clamp(13px, 2.5vh, 18px);
+    }
+}

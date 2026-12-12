@@ -1236,3 +1236,26 @@ body {
         flex-shrink: 1 !important;
     }
 }
+/* PORTAL PAGE - ENABLE SCROLLING */
+@media (min-width: 601px) {
+    html,
+    body {
+        height: auto !important;
+        min-height: 100% !important;
+        overflow-x: hidden !important;
+        overflow-y: auto !important;
+    }
+
+    .portal {
+        position: relative !important;
+        min-height: 100vh !important;
+        height: auto !important;
+        overflow: visible !important;
+    }
+
+    #guideScreen {
+        min-height: 100vh !important;
+        height: auto !important;
+        overflow: visible !important;
+    }
+}
