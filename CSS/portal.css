@@ -996,104 +996,78 @@ body {
 }
 
 /* ==========================================
-   PHONE PORTRAIT
+   PHONE LANDSCAPE - SIMRAN BIGGER, BOX SMALLER
 ========================================== */
 
-@media (max-width: 600px) and (orientation: portrait) {
-    #guideScreen,
-    #riddleScreen {
+@media (max-width: 950px) and (orientation: landscape) {
+
+    #guideScreen {
         overflow-y: auto;
         overflow-x: hidden;
-        padding: 15px;
     }
 
-    .guide,
-    .vecna-section {
+    #guideScreen .guide {
         position: relative;
-        top: auto;
         left: auto;
-        bottom: auto;
+        top: auto;
         transform: none;
 
         width: 100%;
-        max-width: 100%;
-        height: auto;
+        min-height: 100vh;
+        margin: 0;
 
-        margin: auto;
-
-        flex-direction: column;
-        align-items: center;
+        display: flex;
+        flex-direction: row;
+        align-items: flex-end;
         justify-content: center;
 
-        gap: 12px;
+        gap: 2vw;
+        padding: 0 3vw;
     }
 
-    .guide .simran {
-        height: 38svh;
-        max-height: 300px;
+    /* BIGGER SIMRAN */
+    #guideScreen .simran {
         width: auto;
-        max-width: 90%;
+        height: 90vh;
+        max-width: 58vw;
+
+        object-fit: contain;
+        object-position: bottom center;
+
+        position: relative;
+        top: 0;
+        align-self: flex-end;
+        flex-shrink: 0;
     }
 
-    .guide .text-box {
-        width: 100%;
-        max-width: 100%;
-        padding: 18px;
-        margin: 0 0 10px;
-    }
+    /* SMALLER DIALOGUE BOX */
+    #guideScreen .text-box {
+        width: 28vw;
+        max-width: 28vw;
+        min-width: 0;
 
-    .guide .text-box p {
-        font-size: 13px;
-        line-height: 1.45;
-    }
-
-    .vecna {
-        width: auto;
-        max-width: 75%;
         height: auto;
-        max-height: 28svh;
-        right: 0;
+        max-height: none;
+
+        padding: 9px 12px;
+        margin: 0 0 17vh 0;
+
+        overflow: visible;
+        flex-shrink: 1;
     }
 
-    .puzzle-box {
-        width: 100%;
-        padding: 18px;
+    #guideScreen .text-box p {
+        font-size: clamp(9px, 1.45vw, 12px);
+        line-height: 1.35;
+        margin-bottom: 6px;
     }
 
-    .puzzle-box h1 {
-        font-size: 23px;
-        margin-bottom: 15px;
-    }
-
-    .puzzle-box p {
-        font-size: 13px;
-    }
-
-    #answer {
-        width: 100%;
-    }
-
-    #enterButton {
-        bottom: 30px;
-    }
-
-    #crossPortalButton {
-        bottom: 20px;
-        padding: 12px 18px;
-        font-size: 13px;
-        letter-spacing: 1px;
-    }
-
-    #tapContinueButton {
-        right: 50% !important;
-        top: auto !important;
-        bottom: 20px !important;
-        transform: translateX(50%) !important;
-        padding: 12px 18px !important;
-        font-size: 13px !important;
+    #guideScreen #continueButton {
+        padding: 6px 12px;
+        font-size: 10px;
+        margin-top: 4px;
     }
 }
-
 
 /* ==========================================
    RESPONSIVE PORTAL - PRESERVE LAPTOP LAYOUT
