@@ -1094,67 +1094,140 @@ body {
     }
 }
 
+
 /* ==========================================
-   PHONE LANDSCAPE
+   RESPONSIVE PORTAL - PRESERVE LAPTOP LAYOUT
 ========================================== */
 
-@media (max-width: 950px) and (orientation: landscape) {
+/* TABLETS AND SMALLER SCREENS */
+@media (max-width: 1000px) {
+
     .guide {
-        width: 96vw;
-        max-width: 96vw;
-        height: 100%;
-        gap: 18px;
+        width: 90vw;
+        max-width: 90vw;
+        gap: 3vw;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
     }
 
     .guide .simran {
-        height: 96%;
+        width: auto;
+        height: 65vh;
+        max-width: 43%;
+        object-fit: contain;
+        flex-shrink: 1;
+        top: 0;
+    }
+
+    .guide .text-box {
+        width: 47%;
+        max-width: 47%;
+        min-width: 0;
+        padding: clamp(12px, 2.5vw, 28px);
+        flex-shrink: 1;
+    }
+
+    .guide .text-box p {
+        font-size: clamp(11px, 1.5vw, 15px);
+        line-height: 1.5;
+    }
+
+    .vecna-section {
+        width: 94vw;
+        max-width: 94vw;
+        gap: 2vw;
+        justify-content: center;
+        flex-direction: row;
+    }
+
+    .vecna {
+        width: 48%;
+        height: 85vh;
+        max-width: 48%;
+        right: 0;
+        object-fit: contain;
+    }
+
+    .puzzle-box {
+        width: 48%;
+        max-width: 48%;
+        min-width: 0;
+        padding: clamp(12px, 2vw, 30px);
+    }
+
+    .puzzle-box h1 {
+        font-size: clamp(19px, 2.8vw, 28px);
+    }
+
+    .puzzle-box p {
+        font-size: clamp(10px, 1.5vw, 15px);
+    }
+
+    #answer {
+        width: 90%;
+    }
+}
+
+/* PHONE LANDSCAPE */
+@media (max-width: 950px) and (orientation: landscape) {
+
+    .guide {
+        width: 90vw;
+        max-width: 90vw;
+        gap: 3vw;
+    }
+
+    .guide .simran {
+        height: 78vh;
         max-width: 42%;
     }
 
     .guide .text-box {
-        width: 52%;
-        max-width: 52%;
-        padding: 13px;
-        margin-bottom: 8px;
+        width: 47%;
+        max-width: 47%;
+        padding: 12px 16px;
+        max-height: 88vh;
+        overflow-y: auto;
     }
 
     .guide .text-box p {
-        font-size: 12px;
-        line-height: 1.35;
-        margin-bottom: 7px;
+        font-size: clamp(10px, 2.1vh, 13px);
+        margin-bottom: 8px;
     }
 
     #continueButton {
         margin-top: 8px;
-        padding: 8px 18px;
+        padding: 7px 16px;
+        font-size: 12px;
     }
 
     .vecna-section {
-        width: 96vw;
-        max-width: 96vw;
-        gap: 10px;
+        width: 94vw;
+        max-width: 94vw;
+        gap: 2vw;
     }
 
     .vecna {
-        width: auto;
-        max-width: 42%;
-        height: 85dvh;
-        right: 0;
+        height: 88vh;
     }
 
     .puzzle-box {
-        width: 55%;
-        padding: 13px;
+        max-height: 90vh;
+        overflow-y: auto;
+        padding: 12px;
     }
 
     .puzzle-box h1 {
-        font-size: 20px;
+        font-size: clamp(17px, 3.5vh, 23px);
         margin-bottom: 10px;
     }
 
     .puzzle-box p {
-        font-size: 11px;
-        line-height: 1.3;
+        font-size: clamp(10px, 2vh, 13px);
         margin-bottom: 6px;
     }
 
@@ -1165,22 +1238,7 @@ body {
 
     #submitButton {
         margin-top: 8px;
-        padding: 8px 22px;
-    }
-
-    #enterButton {
-        bottom: 18px;
-    }
-
-    #crossPortalButton {
-        bottom: 15px;
-    }
-
-    #tapContinueButton {
-        right: 20px !important;
-        top: auto !important;
-        bottom: 12px !important;
-        transform: none !important;
+        padding: 7px 18px;
     }
 }
 

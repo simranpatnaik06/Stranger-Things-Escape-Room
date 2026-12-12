@@ -504,258 +504,162 @@ body {
 
 
 
+
 /* ==========================================
-   TABLET
+   RESPONSIVE LAYOUT
+   PRESERVE ORIGINAL LAPTOP ALIGNMENT
 ========================================== */
 
-@media (max-width: 850px) {
+/* Smaller laptops and landscape phones */
+@media (max-width: 950px) {
 
     .home-page {
-
         width: calc(100% - 30px);
-
-        height: calc(100vh - 30px);
-
-        margin: 15px;
-
-    }
-
-
-    .navbar {
-
-        height: 190px;
-
-    }
-
-
-    .logo img {
-
-        width: 320px;
-
-    }
-
-
-    .main-content h1 {
-
-        font-size: 32px;
-
-    }
-
-
-    .main-content p {
-
-        font-size: 17px;
-
-    }
-
-}
-
-
-
-/* ==========================================
-   MOBILE
-========================================== */
-
-@media (max-width: 600px) {
-
-    .home-page {
-
-        width: calc(100% - 20px);
-
-        height: calc(100vh - 20px);
-
-        margin: 10px;
-
-    }
-
-
-    .navbar {
-
-        height: 150px;
-
-    }
-
-
-    .logo img {
-
-        width: 260px;
-
-        max-width: 85%;
-
-    }
-
-
-    .main-content {
-
-        padding:
-
-            5px 20px 30px;
-
-    }
-
-
-    .main-content h1 {
-
-        font-size: 25px;
-
-        letter-spacing: 1px;
-
-        line-height: 1.4;
-
-        margin-bottom: 25px;
-
-    }
-
-
-    .main-content p {
-
-        font-size: 13px;
-
-        line-height: 1.8;
-
-    }
-
-
-    .main-content p:nth-of-type(2) {
-
-        margin-bottom: 25px;
-
-    }
-
-
-    .escape-button {
-
-        padding: 13px 28px;
-
-        font-size: 15px;
-
-    }
-
-}
-
-/* LEFT SIDE CONTENT ANIMATION */
-
-.main-content h1,
-.main-content p,
-.main-content .escape-button {
-    opacity: 0;
-    transform: translateX(-50px);
-    animation: slideFadeIn 1s ease forwards;
-}
-
-
-.main-content h1 {
-    animation-delay: 0.3s;
-}
-
-
-.main-content p {
-    animation-delay: 0.7s;
-}
-
-
-.main-content .escape-button {
-    animation-delay: 1.1s;
-}
-
-
-
-
-@keyframes slideFadeIn{
-    from {
-        opacity: 0;
-        transform: translateX(-50px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateX(0);
-    }
-}
-
-/* ==========================================
-   HOME PAGE - PHONE LANDSCAPE
-========================================== */
-
-@media (max-width: 950px) and (orientation: landscape) {
-
-    .home-page {
         min-height: 100svh;
         height: auto;
-        width: 100%;
+        margin: 0 15px;
         overflow: visible;
     }
 
     .navbar {
-        width: 100%;
-        min-height: 65px;
-        height: auto;
-        padding: 8px 5vw;
+        height: clamp(100px, 25vh, 230px);
+        justify-content: center;
+    }
+
+    .logo {
+        justify-content: center;
     }
 
     .logo img {
-        max-height: 55px;
-        width: auto;
+        width: clamp(200px, 32vw, 380px);
+        max-width: 80%;
+        max-height: 22vh;
         object-fit: contain;
     }
 
     .main-content {
         width: 100%;
-        min-height: calc(100svh - 65px);
-        height: auto;
-        padding: 5vh 6vw 7vh;
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        text-align: center;
+        align-items: flex-start;
+        text-align: left;
+        padding: 5px clamp(20px, 4vw, 30px) 40px;
     }
 
     .main-content h1 {
-        font-size: clamp(28px, 5.5vh, 44px);
-        line-height: 1.15;
-        margin-bottom: 12px;
+        font-size: clamp(28px, 4vw, 38px);
+        line-height: 1.45;
+        letter-spacing: 2px;
+        margin-bottom: 30px;
+        text-align: left;
     }
 
     .main-content p {
-        font-size: clamp(12px, 2.3vh, 16px);
-        line-height: 1.5;
-        margin-bottom: 10px;
+        font-size: clamp(13px, 1.8vw, 19px);
+        line-height: 1.9;
+        text-align: left;
+    }
+
+    .main-content p:nth-of-type(2) {
+        margin-bottom: 32px;
     }
 
     .escape-button {
-        font-size: clamp(12px, 2.2vh, 15px);
-        padding: 10px 25px;
-        margin-top: 8px;
-    }
-
-    .background-video {
-        position: fixed;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-    }
-
-    .video-overlay {
-        position: fixed;
-        inset: 0;
+        padding: clamp(11px, 1.5vw, 16px) clamp(25px, 4vw, 55px);
+        font-size: clamp(14px, 1.8vw, 20px);
     }
 }
 
-/* ==========================================
-   HOME PAGE - SCROLL AND BACKGROUND FIX
-========================================== */
+/* Landscape phones - retain laptop-style left alignment */
+@media (max-width: 950px) and (orientation: landscape) {
 
+    .home-page {
+        width: 100%;
+        min-height: 100vh;
+        min-height: 100svh;
+        margin: 0;
+        border-radius: 0;
+    }
+
+    .navbar {
+        height: clamp(75px, 22vh, 150px);
+        justify-content: flex-start;
+        padding: 8px clamp(20px, 4vw, 30px);
+    }
+
+    .logo {
+        justify-content: flex-start;
+    }
+
+    .logo img {
+        width: clamp(150px, 27vw, 320px);
+        max-height: 18vh;
+    }
+
+    .main-content {
+        padding: 5px clamp(20px, 4vw, 30px) 30px;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .main-content h1 {
+        font-size: clamp(23px, 5vh, 38px);
+        line-height: 1.35;
+        margin-bottom: clamp(12px, 3vh, 30px);
+    }
+
+    .main-content p {
+        font-size: clamp(11px, 2.5vh, 17px);
+        line-height: 1.6;
+    }
+
+    .main-content p:nth-of-type(2) {
+        margin-bottom: clamp(12px, 3vh, 25px);
+    }
+
+    .escape-button {
+        font-size: clamp(12px, 2.5vh, 18px);
+        padding: clamp(8px, 1.5vh, 13px) clamp(20px, 4vw, 40px);
+    }
+}
+
+/* Short laptop screens */
+@media (max-height: 650px) and (min-width: 951px) {
+
+    .navbar {
+        height: 28vh;
+    }
+
+    .logo img {
+        max-height: 24vh;
+        width: auto;
+    }
+
+    .main-content {
+        padding-top: 5px;
+    }
+
+    .main-content h1 {
+        font-size: clamp(28px, 5vh, 38px);
+        margin-bottom: 18px;
+    }
+
+    .main-content p {
+        font-size: clamp(13px, 2.5vh, 19px);
+        line-height: 1.6;
+    }
+
+    .main-content p:nth-of-type(2) {
+        margin-bottom: 18px;
+    }
+
+    .escape-button {
+        padding: 10px 35px;
+        font-size: 16px;
+    }
+}
+
+/* Background stability */
 body {
     isolation: isolate;
-}
-
-.home-page {
-    height: auto !important;
-    min-height: calc(100vh - 56px);
-    min-height: calc(100svh - 56px);
-    overflow: visible !important;
 }
 
 .background-video,
@@ -766,57 +670,60 @@ body {
     height: 100%;
     backface-visibility: hidden;
     transform: translate3d(0, 0, 0);
+    pointer-events: none;
 }
 
 /* ==========================================
-   PHONE LANDSCAPE - KEEP LAPTOP ALIGNMENT
+   LARGE LAPTOP SCREENS
+   PRESERVE ORIGINAL HOME PAGE DESIGN
 ========================================== */
 
-@media (max-width: 950px) and (orientation: landscape) {
+@media (min-width: 1400px) {
 
     .home-page {
-        width: 100%;
-        min-height: 100vh;
-        min-height: 100svh;
-        height: auto !important;
+        width: calc(100% - 56px);
+        min-height: calc(100vh - 56px);
         margin: 0;
-        overflow: visible !important;
-        border-radius: 0;
     }
 
     .navbar {
-        height: clamp(90px, 22vh, 190px);
-        justify-content: flex-start;
-        padding-left: clamp(20px, 4vw, 30px);
-    }
-
-    .logo {
-        justify-content: flex-start;
+        height: clamp(230px, 24vh, 280px);
     }
 
     .logo img {
-        width: clamp(170px, 30vw, 320px);
+        width: clamp(380px, 26vw, 460px);
         max-width: 80%;
     }
 
     .main-content {
-        align-items: flex-start;
-        text-align: left;
-        padding: 5px clamp(20px, 4vw, 30px) 40px;
-        width: 100%;
+        padding: 5px 30px 40px;
     }
 
     .main-content h1 {
-        font-size: clamp(25px, 5vh, 38px);
-        text-align: left;
+        font-size: clamp(38px, 2.7vw, 44px);
     }
 
     .main-content p {
-        font-size: clamp(12px, 2.5vh, 17px);
-        text-align: left;
+        font-size: clamp(19px, 1.35vw, 22px);
     }
 
     .escape-button {
-        font-size: clamp(13px, 2.5vh, 18px);
+        font-size: clamp(20px, 1.4vw, 22px);
+    }
+}
+
+/* Extra-wide laptop screens */
+@media (min-width: 1800px) {
+
+    .navbar {
+        height: 280px;
+    }
+
+    .logo img {
+        width: 460px;
+    }
+
+    .main-content {
+        padding-left: 35px;
     }
 }
