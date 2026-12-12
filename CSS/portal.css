@@ -1184,26 +1184,55 @@ body {
     }
 }
 
-/* FINAL GUIDE BOX POSITION AND SIZE */
+/* ==========================================
+   FINAL GUIDE BOX - ALL LAPTOP SIZES
+========================================== */
+
 @media (min-width: 601px) {
+
     #guideScreen .guide {
         display: flex !important;
         align-items: center !important;
         justify-content: center !important;
-        gap: 45px !important;
+        gap: clamp(25px, 3.5vw, 55px) !important;
+
+        width: min(95vw, 1500px) !important;
+        max-width: 95vw !important;
     }
 
     #guideScreen .guide .text-box {
-        width: 420px !important;
-        height: 340px !important;
-       height: 340px !important;
-min-height: 0 !important;
-aspect-ratio: auto !important;
+        width: clamp(420px, 36vw, 620px) !important;
+        min-width: 0 !important;
+        max-width: 52% !important;
+
+        height: auto !important;
+        min-height: 340px !important;
+        max-height: 85vh !important;
+
+        padding: clamp(25px, 2.5vw, 42px) !important;
+
         margin: 0 !important;
-        flex: 0 0 420px !important;
+
+        flex: 1 1 auto !important;
+
         display: flex !important;
         flex-direction: column !important;
         justify-content: center !important;
+
         box-sizing: border-box !important;
+        overflow-y: auto !important;
+        overflow-wrap: break-word;
+    }
+
+    #guideScreen .guide .text-box p {
+        font-size: clamp(15px, 1.15vw, 19px) !important;
+        line-height: 1.6 !important;
+        margin-bottom: 15px !important;
+        overflow-wrap: break-word;
+    }
+
+    #guideScreen .guide .simran {
+        max-width: 46% !important;
+        flex-shrink: 1 !important;
     }
 }

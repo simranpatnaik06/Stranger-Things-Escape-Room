@@ -454,42 +454,99 @@ body {
     }
 }
 
-/* Landscape phones */
+/* =========================================
+   MOBILE LANDSCAPE - TWO PUZZLES PER ROW
+========================================= */
+
 @media (max-width: 900px) and (orientation: landscape) {
+
     .navbar {
-        min-height: 76px;
-        padding: 8px 20px;
+        min-height: 65px;
+        height: auto;
+        padding: 6px 18px;
     }
 
     .navbar > .container-fluid {
         flex-direction: row;
         justify-content: space-between;
+        flex-wrap: nowrap;
+        gap: 8px;
     }
 
     .logo-img {
-        height: 58px;
+        height: 52px;
     }
 
     .nav-links {
         width: auto;
         justify-content: flex-end;
-        gap: 4px 10px;
+        flex-wrap: wrap;
+        gap: 2px 8px;
     }
 
     .nav-link {
-        font-size: 13px;
+        font-size: 12px;
         margin: 2px;
+        height: auto;
+        padding: 4px;
     }
 
     .heading {
-        margin: 22px 0 18px;
+        margin: 15px 0 12px;
     }
 
     .heading h1 {
-        font-size: clamp(30px, 5vw, 42px);
+        font-size: clamp(25px, 4vw, 38px);
+        letter-spacing: 2px;
+    }
+
+    .heading p {
+        font-size: 12px;
+    }
+
+    .container.pb-5 {
+        width: 94%;
+    }
+
+    /* Exactly two puzzle cards per row */
+    .row.g-4 > [class*="col-"] {
+        flex: 0 0 50%;
+        width: 50%;
+    }
+
+    .puzzle-card {
+        min-height: 0;
+        height: 100%;
+    }
+
+    .puzzle-image {
+        height: clamp(100px, 22vh, 155px);
+    }
+
+    .puzzle-content {
+        padding: 10px;
+    }
+
+    .puzzle-number {
+        font-size: 13px;
+    }
+
+    .puzzle-name {
+        font-size: 17px;
+        margin: 5px 0;
+    }
+
+    .description {
+        font-size: 12px;
+        min-height: 0;
+        margin-bottom: 10px;
+    }
+
+    .enter-button {
+        font-size: 13px;
+        padding: 6px 15px;
     }
 }
-
 /* Short laptop screens */
 @media (max-height: 650px) and (min-width: 601px) {
     .heading {

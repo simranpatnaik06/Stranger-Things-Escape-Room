@@ -1715,12 +1715,24 @@ body {
         flex-direction: row;
         align-items: flex-end;
         justify-content: center;
-        gap: 2vw;
+        gap: 3vw;
     }
 
     .jasmine-frame {
-        width: 40vw;
+        width: clamp(150px, 28vw, 320px);
         height: 100%;
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+        flex-shrink: 0;
+    }
+
+    .jasmine {
+        width: auto;
+        height: 100%;
+        max-width: 100%;
+        object-fit: contain;
+        object-position: bottom center;
     }
 
     .dialogue-box {
@@ -1749,7 +1761,6 @@ body {
         padding-top: 90px;
     }
 }
-
 
 /* ==========================================
    PHONE PORTRAIT
