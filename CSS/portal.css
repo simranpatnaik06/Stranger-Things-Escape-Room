@@ -1243,8 +1243,8 @@ body {
     /* SIMRAN */
     #guideScreen .simran {
         width: auto;
-        height: 75svh;
-        max-width: 52%;
+        height: 105svh;
+        max-width: 72%;
         object-fit: contain;
         object-position: bottom center;
 
@@ -1257,7 +1257,7 @@ body {
     /* DIALOGUE - FOREHEAD TO WAIST HEIGHT */
     #guideScreen .text-box {
         width: 34%;
-        max-width: 34%;
+        max-width: 14%;
         min-width: 0;
 
         height: auto;
@@ -1272,8 +1272,8 @@ body {
 
     #guideScreen .text-box p {
         font-size: clamp(10px, 1.7vh, 12px);
-        line-height: 1.4;
-        margin-bottom: 7px;
+        line-height: 1.2;
+        margin-bottom: 6px;
     }
 
     #guideScreen #continueButton {
